@@ -1,0 +1,3050 @@
+2026-10-08 09:23:16 FILE EXECUTED
+2026-10-08 09:23:16 | PAYMENTS API REACHED
+QR ID: qr_TlMZfDxlkbqzeW
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:23:17 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:23:17 | BEFORE FOREACH
+2026-10-08 09:23:21 FILE EXECUTED
+2026-10-08 09:23:21 | PAYMENTS API REACHED
+QR ID: qr_TlMZfDxlkbqzeW
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:23:22 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:23:22 | BEFORE FOREACH
+2026-10-08 09:23:26 FILE EXECUTED
+2026-10-08 09:23:26 | PAYMENTS API REACHED
+QR ID: qr_TlMZfDxlkbqzeW
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:23:27 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:23:27 | BEFORE FOREACH
+2026-10-08 09:23:31 FILE EXECUTED
+2026-10-08 09:23:31 | PAYMENTS API REACHED
+QR ID: qr_TlMZfDxlkbqzeW
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:23:32 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:23:32 | BEFORE FOREACH
+2026-10-08 09:23:36 FILE EXECUTED
+2026-10-08 09:23:36 | PAYMENTS API REACHED
+QR ID: qr_TlMZfDxlkbqzeW
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:23:37 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:23:37 | BEFORE FOREACH
+2026-10-08 09:23:41 FILE EXECUTED
+2026-10-08 09:23:41 | PAYMENTS API REACHED
+QR ID: qr_TlMZfDxlkbqzeW
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:23:42 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:23:42 | BEFORE FOREACH
+2026-10-08 09:23:46 FILE EXECUTED
+2026-10-08 09:23:46 | PAYMENTS API REACHED
+QR ID: qr_TlMZfDxlkbqzeW
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:23:48 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:23:48 | BEFORE FOREACH
+2026-10-08 09:23:52 FILE EXECUTED
+2026-10-08 09:23:52 | PAYMENTS API REACHED
+QR ID: qr_TlMZfDxlkbqzeW
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:23:53 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:23:53 | BEFORE FOREACH
+2026-10-08 09:23:57 FILE EXECUTED
+2026-10-08 09:23:57 | PAYMENTS API REACHED
+QR ID: qr_TlMZfDxlkbqzeW
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:23:57 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:23:57 | BEFORE FOREACH
+2026-10-08 09:24:02 FILE EXECUTED
+2026-10-08 09:24:02 | PAYMENTS API REACHED
+QR ID: qr_TlMZfDxlkbqzeW
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:24:02 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:24:02 | BEFORE FOREACH
+2026-10-08 09:24:06 FILE EXECUTED
+2026-10-08 09:24:06 | PAYMENTS API REACHED
+QR ID: qr_TlMZfDxlkbqzeW
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:24:07 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:24:07 | BEFORE FOREACH
+2026-10-08 09:24:11 FILE EXECUTED
+2026-10-08 09:24:11 | PAYMENTS API REACHED
+QR ID: qr_TlMZfDxlkbqzeW
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:24:12 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:24:12 | BEFORE FOREACH
+2026-10-08 09:33:59 FILE EXECUTED
+2026-10-08 09:33:59 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:34:00 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:34:00 | BEFORE FOREACH
+2026-10-08 09:34:04 FILE EXECUTED
+2026-10-08 09:34:04 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:34:05 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:34:05 | BEFORE FOREACH
+2026-10-08 09:34:09 FILE EXECUTED
+2026-10-08 09:34:09 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:34:10 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:34:10 | BEFORE FOREACH
+2026-10-08 09:34:14 FILE EXECUTED
+2026-10-08 09:34:14 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:34:15 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:34:15 | BEFORE FOREACH
+2026-10-08 09:34:19 FILE EXECUTED
+2026-10-08 09:34:19 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:34:20 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:34:20 | BEFORE FOREACH
+2026-10-08 09:34:25 FILE EXECUTED
+2026-10-08 09:34:25 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:34:26 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:34:26 | BEFORE FOREACH
+2026-10-08 09:34:30 FILE EXECUTED
+2026-10-08 09:34:30 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:34:31 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:34:31 | BEFORE FOREACH
+2026-10-08 09:34:36 FILE EXECUTED
+2026-10-08 09:34:36 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:34:37 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:34:37 | BEFORE FOREACH
+2026-10-08 09:34:41 FILE EXECUTED
+2026-10-08 09:34:41 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:34:42 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:34:42 | BEFORE FOREACH
+2026-10-08 09:34:46 FILE EXECUTED
+2026-10-08 09:34:46 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:34:47 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:34:47 | BEFORE FOREACH
+2026-10-08 09:34:52 FILE EXECUTED
+2026-10-08 09:34:52 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:34:53 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:34:53 | BEFORE FOREACH
+2026-10-08 09:34:58 FILE EXECUTED
+2026-10-08 09:34:58 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:34:59 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:34:59 | BEFORE FOREACH
+2026-10-08 09:35:03 FILE EXECUTED
+2026-10-08 09:35:03 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:35:04 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:35:04 | BEFORE FOREACH
+2026-10-08 09:35:09 FILE EXECUTED
+2026-10-08 09:35:09 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:35:11 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:35:11 | BEFORE FOREACH
+2026-10-08 09:35:15 FILE EXECUTED
+2026-10-08 09:35:15 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:35:16 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:35:16 | BEFORE FOREACH
+2026-10-08 09:35:21 FILE EXECUTED
+2026-10-08 09:35:21 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:35:22 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:35:22 | BEFORE FOREACH
+2026-10-08 09:35:26 FILE EXECUTED
+2026-10-08 09:35:26 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:35:27 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:35:27 | BEFORE FOREACH
+2026-10-08 09:35:32 FILE EXECUTED
+2026-10-08 09:35:32 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:35:33 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:35:33 | BEFORE FOREACH
+2026-10-08 09:35:38 FILE EXECUTED
+2026-10-08 09:35:38 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:35:39 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:35:39 | BEFORE FOREACH
+2026-10-08 09:35:44 FILE EXECUTED
+2026-10-08 09:35:44 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:35:45 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:35:45 | BEFORE FOREACH
+2026-10-08 09:35:49 FILE EXECUTED
+2026-10-08 09:35:49 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:35:50 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:35:50 | BEFORE FOREACH
+2026-10-08 09:35:54 FILE EXECUTED
+2026-10-08 09:35:54 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:35:55 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:35:55 | BEFORE FOREACH
+2026-10-08 09:36:00 FILE EXECUTED
+2026-10-08 09:36:00 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:36:01 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:36:01 | BEFORE FOREACH
+2026-10-08 09:36:05 FILE EXECUTED
+2026-10-08 09:36:05 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:36:06 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:36:06 | BEFORE FOREACH
+2026-10-08 09:36:11 FILE EXECUTED
+2026-10-08 09:36:11 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:36:12 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:36:12 | BEFORE FOREACH
+2026-10-08 09:36:17 FILE EXECUTED
+2026-10-08 09:36:17 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:36:18 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:36:18 | BEFORE FOREACH
+2026-10-08 09:36:22 FILE EXECUTED
+2026-10-08 09:36:22 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:36:23 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:36:23 | BEFORE FOREACH
+2026-10-08 09:36:27 FILE EXECUTED
+2026-10-08 09:36:27 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:36:28 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:36:28 | BEFORE FOREACH
+2026-10-08 09:36:33 FILE EXECUTED
+2026-10-08 09:36:33 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:36:34 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:36:34 | BEFORE FOREACH
+2026-10-08 09:36:38 FILE EXECUTED
+2026-10-08 09:36:38 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:36:39 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:36:39 | BEFORE FOREACH
+2026-10-08 09:36:44 FILE EXECUTED
+2026-10-08 09:36:44 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:36:45 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:36:45 | BEFORE FOREACH
+2026-10-08 09:36:49 FILE EXECUTED
+2026-10-08 09:36:49 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:36:50 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:36:50 | BEFORE FOREACH
+2026-10-08 09:36:54 FILE EXECUTED
+2026-10-08 09:36:54 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:36:55 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:36:55 | BEFORE FOREACH
+2026-10-08 09:37:00 FILE EXECUTED
+2026-10-08 09:37:00 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:37:01 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:37:01 | BEFORE FOREACH
+2026-10-08 09:37:05 FILE EXECUTED
+2026-10-08 09:37:05 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:37:06 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:37:06 | BEFORE FOREACH
+2026-10-08 09:37:10 FILE EXECUTED
+2026-10-08 09:37:10 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:37:11 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:37:11 | BEFORE FOREACH
+2026-10-08 09:37:15 FILE EXECUTED
+2026-10-08 09:37:15 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:37:16 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:37:16 | BEFORE FOREACH
+2026-10-08 09:37:20 FILE EXECUTED
+2026-10-08 09:37:20 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:37:21 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:37:21 | BEFORE FOREACH
+2026-10-08 09:37:26 FILE EXECUTED
+2026-10-08 09:37:26 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:37:27 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:37:27 | BEFORE FOREACH
+2026-10-08 09:37:31 FILE EXECUTED
+2026-10-08 09:37:31 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:37:32 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:37:32 | BEFORE FOREACH
+2026-10-08 09:37:37 FILE EXECUTED
+2026-10-08 09:37:37 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:37:38 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:37:38 | BEFORE FOREACH
+2026-10-08 09:37:42 FILE EXECUTED
+2026-10-08 09:37:42 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:37:43 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:37:43 | BEFORE FOREACH
+2026-10-08 09:37:47 FILE EXECUTED
+2026-10-08 09:37:47 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:37:48 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:37:48 | BEFORE FOREACH
+2026-10-08 09:37:53 FILE EXECUTED
+2026-10-08 09:37:53 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:37:54 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:37:54 | BEFORE FOREACH
+2026-10-08 09:37:59 FILE EXECUTED
+2026-10-08 09:37:59 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:38:00 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:38:00 | BEFORE FOREACH
+2026-10-08 09:38:04 FILE EXECUTED
+2026-10-08 09:38:04 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:38:05 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:38:05 | BEFORE FOREACH
+2026-10-08 09:38:10 FILE EXECUTED
+2026-10-08 09:38:10 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:38:11 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:38:11 | BEFORE FOREACH
+2026-10-08 09:38:15 FILE EXECUTED
+2026-10-08 09:38:15 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:38:16 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:38:16 | BEFORE FOREACH
+2026-10-08 09:38:20 FILE EXECUTED
+2026-10-08 09:38:20 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:38:21 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:38:21 | BEFORE FOREACH
+2026-10-08 09:38:26 FILE EXECUTED
+2026-10-08 09:38:26 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:38:27 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:38:27 | BEFORE FOREACH
+2026-10-08 09:38:32 FILE EXECUTED
+2026-10-08 09:38:32 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:38:33 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:38:33 | BEFORE FOREACH
+2026-10-08 09:38:38 FILE EXECUTED
+2026-10-08 09:38:38 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:38:39 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:38:39 | BEFORE FOREACH
+2026-10-08 09:38:44 FILE EXECUTED
+2026-10-08 09:38:44 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:38:45 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:38:45 | BEFORE FOREACH
+2026-10-08 09:38:50 FILE EXECUTED
+2026-10-08 09:38:50 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:38:51 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:38:51 | BEFORE FOREACH
+2026-10-08 09:38:55 FILE EXECUTED
+2026-10-08 09:38:55 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:38:56 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:38:56 | BEFORE FOREACH
+2026-10-08 09:39:01 FILE EXECUTED
+2026-10-08 09:39:01 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:39:02 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:39:02 | BEFORE FOREACH
+2026-10-08 09:39:07 FILE EXECUTED
+2026-10-08 09:39:07 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:39:08 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:39:08 | BEFORE FOREACH
+2026-10-08 09:39:13 FILE EXECUTED
+2026-10-08 09:39:13 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:39:14 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:39:14 | BEFORE FOREACH
+2026-10-08 09:39:19 FILE EXECUTED
+2026-10-08 09:39:19 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:39:20 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:39:20 | BEFORE FOREACH
+2026-10-08 09:39:24 FILE EXECUTED
+2026-10-08 09:39:24 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:39:25 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:39:25 | BEFORE FOREACH
+2026-10-08 09:39:30 FILE EXECUTED
+2026-10-08 09:39:30 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:39:31 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:39:31 | BEFORE FOREACH
+2026-10-08 09:39:36 FILE EXECUTED
+2026-10-08 09:39:36 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:39:37 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:39:37 | BEFORE FOREACH
+2026-10-08 09:39:41 FILE EXECUTED
+2026-10-08 09:39:41 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:39:42 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:39:42 | BEFORE FOREACH
+2026-10-08 09:39:47 FILE EXECUTED
+2026-10-08 09:39:47 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:39:49 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:39:49 | BEFORE FOREACH
+2026-10-08 09:39:53 FILE EXECUTED
+2026-10-08 09:39:53 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:39:54 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:39:54 | BEFORE FOREACH
+2026-10-08 09:39:59 FILE EXECUTED
+2026-10-08 09:39:59 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:40:00 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:40:00 | BEFORE FOREACH
+2026-10-08 09:40:05 FILE EXECUTED
+2026-10-08 09:40:05 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:40:07 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:40:07 | BEFORE FOREACH
+2026-10-08 09:40:11 FILE EXECUTED
+2026-10-08 09:40:11 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:40:13 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:40:13 | BEFORE FOREACH
+2026-10-08 09:40:17 FILE EXECUTED
+2026-10-08 09:40:17 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:40:18 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:40:18 | BEFORE FOREACH
+2026-10-08 09:40:23 FILE EXECUTED
+2026-10-08 09:40:23 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:40:24 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:40:24 | BEFORE FOREACH
+2026-10-08 09:40:28 FILE EXECUTED
+2026-10-08 09:40:28 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:40:29 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:40:29 | BEFORE FOREACH
+2026-10-08 09:40:34 FILE EXECUTED
+2026-10-08 09:40:34 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:40:35 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:40:35 | BEFORE FOREACH
+2026-10-08 09:40:40 FILE EXECUTED
+2026-10-08 09:40:40 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:40:41 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:40:41 | BEFORE FOREACH
+2026-10-08 09:40:46 FILE EXECUTED
+2026-10-08 09:40:46 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:40:47 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:40:47 | BEFORE FOREACH
+2026-10-08 09:40:52 FILE EXECUTED
+2026-10-08 09:40:52 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:40:54 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:40:54 | BEFORE FOREACH
+2026-10-08 09:40:58 FILE EXECUTED
+2026-10-08 09:40:58 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:40:59 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:40:59 | BEFORE FOREACH
+2026-10-08 09:41:04 FILE EXECUTED
+2026-10-08 09:41:04 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:41:05 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:41:05 | BEFORE FOREACH
+2026-10-08 09:41:10 FILE EXECUTED
+2026-10-08 09:41:10 | PAYMENTS API REACHED
+QR ID: qr_TlMkyxy7T8GScO
+EXPECTED AMOUNT: 63782
+PAYMENTS COUNT: 0
+====================================
+2026-10-08 09:41:11 | RAW PAYMENTS RESPONSE
+Razorpay\Api\Collection Object
+(
+    [attributes:protected] => Array
+        (
+            [entity] => collection
+            [count] => 0
+            [items] => Razorpay\Api\Collection Object
+                (
+                    [attributes:protected] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+====================================
+2026-10-08 09:41:11 | BEFORE FOREACH
+2026-10-08 09:41:16 FILE EXECUTED
+2026-10-08 09:41:22 FILE EXECUTED
+2026-10-08 09:41:28 FILE EXECUTED
+2026-10-08 09:41:33 FILE EXECUTED
+2026-10-08 09:41:39 FILE EXECUTED
+2026-10-08 09:41:45 FILE EXECUTED
+2026-10-08 09:41:50 FILE EXECUTED
+2026-10-08 09:41:55 FILE EXECUTED
+2026-10-08 09:42:00 FILE EXECUTED
+2026-10-08 09:42:06 FILE EXECUTED
+2026-10-08 09:42:12 FILE EXECUTED
+2026-10-08 09:42:18 FILE EXECUTED
+2026-10-08 09:42:23 FILE EXECUTED
+2026-10-08 09:42:28 FILE EXECUTED
+2026-10-08 09:42:34 FILE EXECUTED
+2026-10-08 09:42:40 FILE EXECUTED
+2026-10-08 09:42:46 FILE EXECUTED
+2026-10-08 09:42:52 FILE EXECUTED
+2026-10-08 09:42:57 FILE EXECUTED
+2026-10-08 09:43:02 FILE EXECUTED
+2026-10-08 09:43:08 FILE EXECUTED
+2026-10-08 09:43:14 FILE EXECUTED
+2026-10-08 09:43:20 FILE EXECUTED
+2026-10-08 09:43:26 FILE EXECUTED
+2026-10-08 09:43:31 FILE EXECUTED
+2026-10-08 09:43:37 FILE EXECUTED
+2026-10-08 09:43:42 FILE EXECUTED
+2026-10-08 09:43:48 FILE EXECUTED
+2026-10-08 09:43:54 FILE EXECUTED
+2026-10-08 09:43:59 FILE EXECUTED
+2026-10-08 09:44:04 FILE EXECUTED
+2026-10-08 09:44:09 FILE EXECUTED
+2026-10-08 09:44:15 FILE EXECUTED
+2026-10-08 09:44:21 FILE EXECUTED
+2026-10-08 09:44:27 FILE EXECUTED
+2026-10-08 09:44:33 FILE EXECUTED
+2026-10-08 09:44:38 FILE EXECUTED
+2026-10-08 09:44:44 FILE EXECUTED
+2026-10-08 09:44:50 FILE EXECUTED
+2026-10-08 09:44:56 FILE EXECUTED
+2026-10-08 09:45:02 FILE EXECUTED
+2026-10-08 09:45:08 FILE EXECUTED
+2026-10-08 09:45:14 FILE EXECUTED
+2026-10-08 09:45:19 FILE EXECUTED
+2026-10-08 09:45:25 FILE EXECUTED
+2026-10-08 09:45:30 FILE EXECUTED
+2026-10-08 09:45:35 FILE EXECUTED
+2026-10-08 09:45:41 FILE EXECUTED
+2026-10-08 09:45:47 FILE EXECUTED
+2026-10-08 09:45:53 FILE EXECUTED
+2026-10-08 09:45:59 FILE EXECUTED
+2026-10-08 09:46:05 FILE EXECUTED
+2026-10-08 09:46:11 FILE EXECUTED
+2026-10-08 09:46:17 FILE EXECUTED
+2026-10-08 09:46:22 FILE EXECUTED
+2026-10-08 09:46:27 FILE EXECUTED
+2026-10-08 09:46:32 FILE EXECUTED
+2026-10-08 09:46:38 FILE EXECUTED
+2026-10-08 09:46:44 FILE EXECUTED
+2026-10-08 09:46:50 FILE EXECUTED
+2026-10-08 09:46:56 FILE EXECUTED
+2026-10-08 09:47:01 FILE EXECUTED
+2026-10-08 10:19:42 FILE EXECUTED
+2026-10-08 10:19:47 FILE EXECUTED
+2026-10-08 10:19:52 FILE EXECUTED
+2026-10-08 10:19:57 FILE EXECUTED
+2026-10-08 10:19:59 FILE EXECUTED
+2026-10-08 10:20:04 FILE EXECUTED
+2026-10-08 10:20:09 FILE EXECUTED
+2026-10-08 10:20:15 FILE EXECUTED
+2026-10-08 10:20:21 FILE EXECUTED
+2026-10-08 10:20:27 FILE EXECUTED
+2026-10-08 10:20:32 FILE EXECUTED
+2026-10-08 10:20:37 FILE EXECUTED
+2026-10-08 10:20:39 FILE EXECUTED
+2026-10-08 10:20:45 FILE EXECUTED
+2026-10-08 10:20:50 FILE EXECUTED
+2026-10-08 10:20:55 FILE EXECUTED
+2026-10-08 10:21:00 FILE EXECUTED
+2026-10-08 10:21:05 FILE EXECUTED
+2026-10-08 10:21:10 FILE EXECUTED
+2026-10-08 10:21:16 FILE EXECUTED
+2026-10-08 10:21:21 FILE EXECUTED
+2026-10-08 10:21:27 FILE EXECUTED
+2026-10-08 10:21:33 FILE EXECUTED
+2026-10-08 10:21:39 FILE EXECUTED
+2026-10-08 10:21:45 FILE EXECUTED
+2026-10-08 10:21:50 FILE EXECUTED
+2026-10-08 10:21:55 FILE EXECUTED
+2026-10-08 10:22:01 FILE EXECUTED
+2026-10-08 10:22:06 FILE EXECUTED
+2026-10-08 10:22:12 FILE EXECUTED
+2026-10-08 10:22:18 FILE EXECUTED
+2026-10-08 10:22:23 FILE EXECUTED
+2026-10-08 10:22:29 FILE EXECUTED
+2026-10-08 10:22:35 FILE EXECUTED
+2026-10-08 10:22:41 FILE EXECUTED
+2026-10-08 10:22:46 FILE EXECUTED
+2026-10-08 10:22:52 FILE EXECUTED
+2026-10-08 10:22:58 FILE EXECUTED
+2026-10-08 10:23:04 FILE EXECUTED
+2026-10-08 10:23:09 FILE EXECUTED
+2026-10-08 10:23:14 FILE EXECUTED
+2026-10-08 10:23:20 FILE EXECUTED
+2026-10-08 10:23:26 FILE EXECUTED
+2026-10-08 10:23:32 FILE EXECUTED
+2026-10-08 10:23:37 FILE EXECUTED
+2026-10-08 10:23:43 FILE EXECUTED
+2026-10-08 10:23:49 FILE EXECUTED
+2026-10-08 10:23:54 FILE EXECUTED
+2026-10-08 10:23:59 FILE EXECUTED
+2026-10-08 10:24:05 FILE EXECUTED
+2026-10-08 10:24:11 FILE EXECUTED
+2026-10-08 10:24:17 FILE EXECUTED
+2026-10-08 10:24:23 FILE EXECUTED
+2026-10-08 10:24:28 FILE EXECUTED
+2026-10-08 10:24:33 FILE EXECUTED
+2026-10-08 10:24:38 FILE EXECUTED
+2026-10-08 10:24:43 FILE EXECUTED
+2026-10-08 10:24:46 FILE EXECUTED
+2026-10-08 10:24:51 FILE EXECUTED
+2026-10-08 10:24:57 FILE EXECUTED
+2026-10-08 10:25:02 FILE EXECUTED
+2026-10-08 10:25:07 FILE EXECUTED
+2026-10-08 10:25:12 FILE EXECUTED
+2026-10-08 10:25:17 FILE EXECUTED
+2026-10-08 10:25:22 FILE EXECUTED
+2026-10-08 10:25:27 FILE EXECUTED
+2026-10-08 10:25:32 FILE EXECUTED
+2026-10-08 10:25:37 FILE EXECUTED
+2026-10-08 10:25:42 FILE EXECUTED
+2026-10-08 10:25:47 FILE EXECUTED
+2026-10-08 10:25:52 FILE EXECUTED
+2026-10-08 10:25:57 FILE EXECUTED
+2026-10-08 10:26:02 FILE EXECUTED
+2026-10-08 10:26:07 FILE EXECUTED
+2026-10-08 10:26:12 FILE EXECUTED
+2026-10-08 10:26:17 FILE EXECUTED
+2026-10-08 10:26:22 FILE EXECUTED
+2026-10-08 10:26:27 FILE EXECUTED
+2026-10-08 10:26:32 FILE EXECUTED
+2026-10-08 10:26:37 FILE EXECUTED
+2026-10-08 10:26:42 FILE EXECUTED
+2026-10-08 10:26:47 FILE EXECUTED
+2026-10-08 10:26:52 FILE EXECUTED
+2026-10-08 10:26:57 FILE EXECUTED
+2026-10-08 10:27:02 FILE EXECUTED
+2026-10-08 10:31:32 FILE EXECUTED
+2026-10-08 10:31:37 FILE EXECUTED
+2026-10-08 10:31:42 FILE EXECUTED
+2026-10-08 10:31:47 FILE EXECUTED
+2026-10-08 10:31:52 FILE EXECUTED
+2026-10-08 10:31:57 FILE EXECUTED
+2026-10-08 10:32:03 FILE EXECUTED
+2026-10-08 10:32:08 FILE EXECUTED
+2026-10-08 10:32:13 FILE EXECUTED
+2026-10-08 10:32:18 FILE EXECUTED
+2026-10-08 10:32:23 FILE EXECUTED
+2026-10-08 10:32:28 FILE EXECUTED
+2026-10-08 10:48:27 FILE EXECUTED
+2026-10-08 10:48:32 FILE EXECUTED
+2026-10-08 10:48:37 FILE EXECUTED
+2026-10-08 10:48:42 FILE EXECUTED
+2026-10-08 10:48:47 FILE EXECUTED
+2026-10-08 10:48:52 FILE EXECUTED
+2026-10-08 10:48:57 FILE EXECUTED
+2026-10-08 10:49:03 FILE EXECUTED
+2026-10-08 10:49:08 FILE EXECUTED
+2026-10-08 10:49:13 FILE EXECUTED
+2026-10-08 10:49:18 FILE EXECUTED
+2026-10-08 10:49:23 FILE EXECUTED
+2026-10-08 10:49:28 FILE EXECUTED
+2026-10-08 10:49:33 FILE EXECUTED
+2026-10-08 10:49:38 FILE EXECUTED
+2026-10-08 10:49:44 FILE EXECUTED
+2026-10-08 10:49:49 FILE EXECUTED
+2026-10-08 10:49:54 FILE EXECUTED
+2026-10-08 10:49:59 FILE EXECUTED
+2026-10-08 10:50:04 FILE EXECUTED
+2026-10-08 10:50:09 FILE EXECUTED
+2026-10-08 10:50:14 FILE EXECUTED
+2026-10-08 10:50:19 FILE EXECUTED
+2026-10-08 10:50:24 FILE EXECUTED
+2026-10-08 10:50:29 FILE EXECUTED
+2026-10-08 10:50:34 FILE EXECUTED
+2026-10-08 10:50:39 FILE EXECUTED
+2026-10-08 10:50:44 FILE EXECUTED
+2026-10-08 10:50:49 FILE EXECUTED
+2026-10-08 10:50:55 FILE EXECUTED
+2026-10-08 10:51:00 FILE EXECUTED
+2026-10-08 10:51:05 FILE EXECUTED
+2026-10-08 10:51:10 FILE EXECUTED
+2026-10-08 10:51:15 FILE EXECUTED
+2026-10-08 10:51:20 FILE EXECUTED
+2026-10-08 10:51:25 FILE EXECUTED
+2026-10-08 10:51:30 FILE EXECUTED
+2026-10-08 10:51:35 FILE EXECUTED
+2026-10-08 10:51:40 FILE EXECUTED
+2026-10-08 10:51:45 FILE EXECUTED
+2026-10-08 10:51:50 FILE EXECUTED
+2026-10-08 10:51:55 FILE EXECUTED
+2026-10-08 10:52:00 FILE EXECUTED
+2026-10-08 10:52:05 FILE EXECUTED
+2026-10-08 10:52:11 FILE EXECUTED
+2026-10-08 10:52:16 FILE EXECUTED
+2026-10-08 10:52:21 FILE EXECUTED
+2026-10-08 10:52:26 FILE EXECUTED
+2026-10-08 10:52:32 FILE EXECUTED
+2026-10-08 10:52:37 FILE EXECUTED
+2026-10-08 10:52:42 FILE EXECUTED
+2026-10-08 10:52:47 FILE EXECUTED
+2026-10-08 10:52:52 FILE EXECUTED
+2026-10-08 10:52:57 FILE EXECUTED
+2026-10-08 10:53:03 FILE EXECUTED
+2026-10-08 10:53:08 FILE EXECUTED
+2026-10-08 10:53:13 FILE EXECUTED
+2026-10-08 10:53:18 FILE EXECUTED
+2026-10-08 10:53:23 FILE EXECUTED
+2026-10-08 10:53:28 FILE EXECUTED
+2026-10-08 10:53:34 FILE EXECUTED
+2026-10-08 10:53:39 FILE EXECUTED
+2026-10-08 10:53:43 FILE EXECUTED
+2026-10-08 10:53:48 FILE EXECUTED
+2026-10-08 10:53:54 FILE EXECUTED
+2026-10-08 10:53:59 FILE EXECUTED
+2026-10-08 10:54:04 FILE EXECUTED
+2026-10-08 10:54:09 FILE EXECUTED
+2026-10-08 10:54:14 FILE EXECUTED
+2026-10-08 10:54:19 FILE EXECUTED
+2026-10-08 10:54:24 FILE EXECUTED
+2026-10-08 10:54:29 FILE EXECUTED
+2026-10-08 10:54:34 FILE EXECUTED
+2026-10-08 10:54:39 FILE EXECUTED
+2026-10-08 10:54:44 FILE EXECUTED
+2026-10-08 10:54:49 FILE EXECUTED
+2026-10-08 10:54:55 FILE EXECUTED
+2026-10-08 10:55:00 FILE EXECUTED
+2026-10-08 10:55:05 FILE EXECUTED
+2026-10-08 10:55:10 FILE EXECUTED
+2026-10-08 10:55:15 FILE EXECUTED
+2026-10-08 10:55:21 FILE EXECUTED
+2026-10-08 10:55:26 FILE EXECUTED
+2026-10-08 10:55:31 FILE EXECUTED
+2026-10-08 10:55:36 FILE EXECUTED
+2026-10-08 10:55:41 FILE EXECUTED
+2026-10-08 10:55:46 FILE EXECUTED
+2026-10-08 10:55:51 FILE EXECUTED
+2026-10-08 10:55:56 FILE EXECUTED
+2026-10-08 10:56:01 FILE EXECUTED
+2026-10-08 10:56:06 FILE EXECUTED
+2026-10-08 10:56:11 FILE EXECUTED
+2026-10-08 10:56:16 FILE EXECUTED
+2026-10-08 10:56:22 FILE EXECUTED
+2026-10-08 10:56:28 FILE EXECUTED
+2026-10-08 10:56:33 FILE EXECUTED
+2026-10-08 10:56:38 FILE EXECUTED
+2026-10-08 10:56:43 FILE EXECUTED
+2026-10-08 10:56:48 FILE EXECUTED
+2026-10-08 10:56:53 FILE EXECUTED
+2026-10-08 10:56:58 FILE EXECUTED
+2026-10-08 10:57:03 FILE EXECUTED
+2026-10-08 10:57:08 FILE EXECUTED
+2026-10-08 10:57:13 FILE EXECUTED
+2026-10-08 10:57:18 FILE EXECUTED
+2026-10-08 10:57:23 FILE EXECUTED
+2026-10-08 10:57:28 FILE EXECUTED
+2026-10-08 10:57:33 FILE EXECUTED
+2026-10-08 10:57:38 FILE EXECUTED
+2026-10-08 10:57:43 FILE EXECUTED
+2026-10-08 10:57:48 FILE EXECUTED
+2026-10-08 10:57:54 FILE EXECUTED
+2026-10-08 10:57:59 FILE EXECUTED
+2026-10-08 10:58:04 FILE EXECUTED
+2026-10-08 10:58:09 FILE EXECUTED
+2026-10-08 10:58:14 FILE EXECUTED
+2026-10-08 10:58:19 FILE EXECUTED
+2026-10-08 10:58:24 FILE EXECUTED
+2026-10-08 10:58:29 FILE EXECUTED
+2026-10-08 10:58:35 FILE EXECUTED
+2026-10-08 10:58:40 FILE EXECUTED
+2026-10-08 10:58:45 FILE EXECUTED
+2026-10-08 10:58:50 FILE EXECUTED
+2026-10-08 10:58:55 FILE EXECUTED
+2026-10-08 10:59:00 FILE EXECUTED
+2026-10-08 10:59:05 FILE EXECUTED
+2026-10-08 10:59:10 FILE EXECUTED
+2026-10-08 10:59:16 FILE EXECUTED
+2026-10-08 10:59:21 FILE EXECUTED
+2026-10-08 10:59:26 FILE EXECUTED
+2026-10-08 10:59:31 FILE EXECUTED
+2026-10-08 10:59:36 FILE EXECUTED
+2026-10-08 10:59:41 FILE EXECUTED
+2026-10-08 10:59:46 FILE EXECUTED
+2026-10-08 10:59:51 FILE EXECUTED
+2026-10-08 10:59:56 FILE EXECUTED
+2026-10-08 11:00:01 FILE EXECUTED
+2026-10-08 11:00:07 FILE EXECUTED
+2026-10-08 11:00:12 FILE EXECUTED
+2026-10-08 11:00:17 FILE EXECUTED
+2026-10-08 11:00:22 FILE EXECUTED
+2026-10-08 11:00:27 FILE EXECUTED
+2026-10-08 11:00:33 FILE EXECUTED
+2026-10-08 11:00:37 FILE EXECUTED
+2026-10-08 11:00:42 FILE EXECUTED
+2026-10-08 11:00:48 FILE EXECUTED
+2026-10-08 11:00:53 FILE EXECUTED
+2026-10-08 11:00:58 FILE EXECUTED
+2026-10-08 11:01:03 FILE EXECUTED
+2026-10-08 11:01:08 FILE EXECUTED
+2026-10-08 11:01:13 FILE EXECUTED
+2026-10-08 11:01:19 FILE EXECUTED
+2026-10-08 11:01:24 FILE EXECUTED
+2026-10-08 11:01:29 FILE EXECUTED
+2026-10-08 11:01:34 FILE EXECUTED
+2026-10-08 11:01:39 FILE EXECUTED
+2026-10-08 11:01:45 FILE EXECUTED
+2026-10-08 11:01:51 FILE EXECUTED
+2026-10-08 11:01:57 FILE EXECUTED
+2026-10-08 11:02:03 FILE EXECUTED
+2026-10-08 11:02:09 FILE EXECUTED
+2026-10-08 11:02:15 FILE EXECUTED
+2026-10-08 11:02:21 FILE EXECUTED
+2026-10-08 11:02:27 FILE EXECUTED
+2026-10-08 11:02:33 FILE EXECUTED
+2026-10-08 11:02:39 FILE EXECUTED
+2026-10-08 11:02:44 FILE EXECUTED
+2026-10-08 11:02:50 FILE EXECUTED
+2026-10-08 11:02:56 FILE EXECUTED
+2026-10-08 11:03:02 FILE EXECUTED
+2026-10-08 11:03:08 FILE EXECUTED
+2026-10-08 11:03:14 FILE EXECUTED
+2026-10-08 11:03:20 FILE EXECUTED
+2026-10-08 11:03:26 FILE EXECUTED
+2026-10-08 11:03:32 FILE EXECUTED
+2026-10-08 11:03:37 FILE EXECUTED
+2026-10-08 11:03:42 FILE EXECUTED
+2026-10-08 11:03:48 FILE EXECUTED
+2026-10-08 11:03:54 FILE EXECUTED
+2026-10-08 11:04:00 FILE EXECUTED
+2026-10-08 11:04:19 FILE EXECUTED
+2026-10-08 11:04:25 FILE EXECUTED
+2026-10-08 11:04:31 FILE EXECUTED
+2026-10-08 11:04:36 FILE EXECUTED
+2026-10-08 11:04:42 FILE EXECUTED
+2026-10-08 11:04:48 FILE EXECUTED
+2026-10-08 11:04:54 FILE EXECUTED
+2026-10-08 11:05:00 FILE EXECUTED
+2026-10-08 11:05:06 FILE EXECUTED
+2026-10-08 11:05:12 FILE EXECUTED
+2026-10-08 11:05:18 FILE EXECUTED
+2026-10-08 11:05:31 FILE EXECUTED
+2026-10-08 11:06:15 FILE EXECUTED
+2026-10-08 11:06:21 FILE EXECUTED
+2026-10-08 11:06:26 FILE EXECUTED
+2026-10-08 11:06:31 FILE EXECUTED
+2026-10-08 11:06:36 FILE EXECUTED
+2026-10-08 11:06:42 FILE EXECUTED
+2026-10-08 11:06:47 FILE EXECUTED
+2026-10-08 11:06:53 FILE EXECUTED
+2026-10-08 11:07:01 FILE EXECUTED
+2026-10-08 11:07:07 FILE EXECUTED
+2026-10-08 11:07:15 FILE EXECUTED
+2026-10-08 11:07:21 FILE EXECUTED
+2026-10-08 11:07:27 FILE EXECUTED
+2026-10-08 11:07:32 FILE EXECUTED
+2026-10-08 11:07:37 FILE EXECUTED
+2026-10-08 11:07:43 FILE EXECUTED
+2026-10-08 11:07:48 FILE EXECUTED
+2026-10-08 11:07:54 FILE EXECUTED
+2026-10-08 11:08:00 FILE EXECUTED
+2026-10-08 11:08:06 FILE EXECUTED
+2026-10-08 11:08:11 FILE EXECUTED
+2026-10-08 11:08:17 FILE EXECUTED
+2026-10-08 11:08:22 FILE EXECUTED
+2026-10-08 11:08:27 FILE EXECUTED
+2026-10-08 11:08:33 FILE EXECUTED
+2026-10-08 11:08:39 FILE EXECUTED
+2026-10-08 11:08:45 FILE EXECUTED
+2026-10-08 11:08:50 FILE EXECUTED
+2026-10-08 11:08:55 FILE EXECUTED
+2026-10-08 11:09:01 FILE EXECUTED
+2026-10-08 11:09:07 FILE EXECUTED
+2026-10-08 11:09:12 FILE EXECUTED
+2026-10-08 11:09:17 FILE EXECUTED
+2026-10-08 11:09:23 FILE EXECUTED
+2026-10-08 11:09:29 FILE EXECUTED
+2026-10-08 11:09:34 FILE EXECUTED
+2026-10-08 11:09:40 FILE EXECUTED
+2026-10-08 11:09:45 FILE EXECUTED
+2026-10-08 11:09:51 FILE EXECUTED
+2026-10-08 11:09:57 FILE EXECUTED
+2026-10-08 11:10:02 FILE EXECUTED
+2026-10-08 11:10:07 FILE EXECUTED
+2026-10-08 11:10:13 FILE EXECUTED
+2026-10-08 11:10:19 FILE EXECUTED
+2026-10-08 11:10:25 FILE EXECUTED
+2026-10-08 11:10:30 FILE EXECUTED
+2026-10-08 11:10:36 FILE EXECUTED
+2026-10-08 11:10:42 FILE EXECUTED
+2026-10-08 11:10:47 FILE EXECUTED
+2026-10-08 11:10:52 FILE EXECUTED
+2026-10-08 11:10:58 FILE EXECUTED
+2026-10-08 11:11:03 FILE EXECUTED
+2026-10-08 11:11:08 FILE EXECUTED
+2026-10-08 11:11:13 FILE EXECUTED
+2026-10-08 11:11:20 FILE EXECUTED
+2026-10-08 11:11:26 FILE EXECUTED
+2026-10-08 11:11:31 FILE EXECUTED
+2026-10-08 11:11:37 FILE EXECUTED
+2026-10-08 11:11:43 FILE EXECUTED
+2026-10-08 11:11:49 FILE EXECUTED
+2026-10-08 11:11:55 FILE EXECUTED
+2026-10-08 11:12:01 FILE EXECUTED
+2026-10-08 11:12:07 FILE EXECUTED
+2026-10-08 11:12:13 FILE EXECUTED
+2026-10-08 11:12:19 FILE EXECUTED
+2026-10-08 11:12:25 FILE EXECUTED
+2026-10-08 11:12:30 FILE EXECUTED
+2026-10-08 11:17:59 FILE EXECUTED
+2026-10-08 11:18:04 FILE EXECUTED
+2026-10-08 11:18:09 FILE EXECUTED
+2026-10-08 11:18:14 FILE EXECUTED
+2026-10-08 11:18:19 FILE EXECUTED
+2026-10-08 11:18:24 FILE EXECUTED
+2026-10-08 11:18:29 FILE EXECUTED
+2026-10-08 11:18:34 FILE EXECUTED
+2026-10-08 11:18:39 FILE EXECUTED
+2026-10-08 11:18:44 FILE EXECUTED
+2026-10-08 11:18:49 FILE EXECUTED
+2026-10-08 11:18:54 FILE EXECUTED
+2026-10-08 11:18:59 FILE EXECUTED
+2026-10-08 11:19:04 FILE EXECUTED
+2026-10-08 11:19:09 FILE EXECUTED
+2026-10-08 11:19:14 FILE EXECUTED
+2026-10-08 11:19:19 FILE EXECUTED
+2026-10-08 11:19:24 FILE EXECUTED
+2026-10-08 11:19:29 FILE EXECUTED
+2026-10-08 11:19:34 FILE EXECUTED
+2026-10-08 11:19:39 FILE EXECUTED
+2026-10-08 11:19:44 FILE EXECUTED
+2026-10-08 11:19:50 FILE EXECUTED
+2026-10-08 11:19:56 FILE EXECUTED
+2026-10-08 11:20:02 FILE EXECUTED
+2026-10-08 11:20:08 FILE EXECUTED
+2026-10-08 11:20:13 FILE EXECUTED
+2026-10-08 11:20:21 FILE EXECUTED
+2026-10-08 11:20:27 FILE EXECUTED
+2026-10-08 11:20:33 FILE EXECUTED
+2026-10-08 11:20:39 FILE EXECUTED
+2026-10-08 11:20:45 FILE EXECUTED
+2026-10-08 11:20:50 FILE EXECUTED
+2026-10-08 11:20:55 FILE EXECUTED
+2026-10-08 11:21:01 FILE EXECUTED
+2026-10-08 11:21:07 FILE EXECUTED
+2026-10-08 11:21:13 FILE EXECUTED
+2026-10-08 11:21:19 FILE EXECUTED
+2026-10-08 11:21:24 FILE EXECUTED
+2026-10-08 11:21:30 FILE EXECUTED
+2026-10-08 11:21:36 FILE EXECUTED
+2026-10-08 11:21:42 FILE EXECUTED
+2026-10-08 11:21:48 FILE EXECUTED
+2026-10-08 11:21:54 FILE EXECUTED
+2026-10-08 11:21:59 FILE EXECUTED
+2026-10-08 11:22:04 FILE EXECUTED
+2026-10-08 11:22:09 FILE EXECUTED
+2026-10-08 11:22:14 FILE EXECUTED
+2026-10-08 11:22:19 FILE EXECUTED
+2026-10-08 11:22:25 FILE EXECUTED
+2026-10-08 11:22:30 FILE EXECUTED
+2026-10-08 11:22:35 FILE EXECUTED
+2026-10-08 11:22:40 FILE EXECUTED
+2026-10-08 11:22:45 FILE EXECUTED
+2026-10-08 11:22:50 FILE EXECUTED
+2026-10-08 11:22:56 FILE EXECUTED
+2026-10-08 11:37:26 FILE EXECUTED
+2026-10-08 11:37:31 FILE EXECUTED
+2026-10-08 11:37:36 FILE EXECUTED
+2026-10-08 11:37:41 FILE EXECUTED
+2026-10-08 11:37:46 FILE EXECUTED
+2026-10-08 11:37:51 FILE EXECUTED
+2026-10-08 11:37:56 FILE EXECUTED
+2026-10-08 11:38:01 FILE EXECUTED
+2026-10-08 11:38:06 FILE EXECUTED
+2026-10-08 11:38:11 FILE EXECUTED
+2026-10-08 11:38:16 FILE EXECUTED
+2026-10-08 11:38:21 FILE EXECUTED
+2026-10-08 11:38:27 FILE EXECUTED
+2026-10-08 11:50:35 FILE EXECUTED
+2026-10-08 11:50:40 FILE EXECUTED
+2026-10-08 11:50:45 FILE EXECUTED
+2026-10-08 11:50:50 FILE EXECUTED
+2026-10-08 11:50:55 FILE EXECUTED
+2026-10-08 11:51:00 FILE EXECUTED
+2026-10-08 11:51:05 FILE EXECUTED
+2026-10-08 11:51:10 FILE EXECUTED
+2026-10-08 11:51:16 FILE EXECUTED
+2026-10-08 11:51:21 FILE EXECUTED
+2026-10-08 11:51:26 FILE EXECUTED
+2026-10-09 09:31:50 FILE EXECUTED
+2026-10-09 09:31:55 FILE EXECUTED
+2026-10-09 10:04:36 FILE EXECUTED
+2026-10-09 10:04:42 FILE EXECUTED
+2026-10-09 10:04:47 FILE EXECUTED
+2026-10-09 10:04:52 FILE EXECUTED
+2026-10-09 10:04:57 FILE EXECUTED
+2026-10-09 10:05:02 FILE EXECUTED
+2026-10-09 10:05:07 FILE EXECUTED
+2026-10-09 10:05:13 FILE EXECUTED
+2026-10-09 10:05:18 FILE EXECUTED
+2026-10-09 10:05:23 FILE EXECUTED
+2026-10-09 10:05:29 FILE EXECUTED
+2026-10-09 10:05:34 FILE EXECUTED
+2026-10-09 10:05:39 FILE EXECUTED
+2026-10-09 10:05:44 FILE EXECUTED
+2026-10-09 10:05:49 FILE EXECUTED
+2026-10-09 10:05:54 FILE EXECUTED
+2026-10-09 10:06:00 FILE EXECUTED
+2026-10-09 10:06:05 FILE EXECUTED
+2026-10-09 10:06:10 FILE EXECUTED
+2026-10-09 10:06:15 FILE EXECUTED
+2026-10-09 10:06:20 FILE EXECUTED
+2026-10-09 10:06:25 FILE EXECUTED
+2026-10-09 10:06:30 FILE EXECUTED
+2026-10-09 10:06:35 FILE EXECUTED
+2026-10-09 10:06:40 FILE EXECUTED
+2026-10-09 10:06:45 FILE EXECUTED
+2026-10-09 10:06:50 FILE EXECUTED
+2026-10-09 10:06:55 FILE EXECUTED
+2026-10-09 10:07:00 FILE EXECUTED
+2026-10-09 10:07:06 FILE EXECUTED
+2026-10-09 10:07:11 FILE EXECUTED
+2026-10-10 04:39:21 FILE EXECUTED
+2026-10-10 04:39:26 FILE EXECUTED
+2026-10-10 04:39:31 FILE EXECUTED
+2026-10-10 04:39:37 FILE EXECUTED
+2026-10-10 04:39:42 FILE EXECUTED
+2026-10-10 04:39:47 FILE EXECUTED
+2026-10-10 04:39:52 FILE EXECUTED
+2026-10-10 04:39:57 FILE EXECUTED
+2026-10-10 04:40:03 FILE EXECUTED
+2026-10-10 04:40:08 FILE EXECUTED
+2026-10-10 04:40:13 FILE EXECUTED
+2026-10-10 04:40:18 FILE EXECUTED
+2026-10-10 04:40:23 FILE EXECUTED
+2026-10-10 04:40:29 FILE EXECUTED
+2026-10-10 04:40:34 FILE EXECUTED
+2026-10-10 04:40:40 FILE EXECUTED
+2026-10-10 04:40:45 FILE EXECUTED
+2026-10-10 04:40:50 FILE EXECUTED
+2026-10-10 04:40:55 FILE EXECUTED
+2026-10-10 04:41:00 FILE EXECUTED
+2026-10-10 04:41:06 FILE EXECUTED
+2026-10-10 04:41:11 FILE EXECUTED
+2026-10-10 04:41:16 FILE EXECUTED
+2026-10-10 04:41:21 FILE EXECUTED
+2026-10-10 04:41:26 FILE EXECUTED
+2026-10-10 04:41:31 FILE EXECUTED
+2026-10-10 04:41:36 FILE EXECUTED
+2026-10-10 04:41:42 FILE EXECUTED
+2026-10-10 04:41:47 FILE EXECUTED
+2026-10-10 04:41:52 FILE EXECUTED
+2026-10-10 04:41:57 FILE EXECUTED
+2026-10-10 04:42:03 FILE EXECUTED
+2026-10-10 04:42:08 FILE EXECUTED
+2026-10-10 04:42:13 FILE EXECUTED
+2026-10-10 04:42:18 FILE EXECUTED
+2026-10-10 04:42:24 FILE EXECUTED
+2026-10-10 04:42:29 FILE EXECUTED
+2026-10-10 04:42:34 FILE EXECUTED
+2026-10-10 04:42:39 FILE EXECUTED
+2026-10-10 04:42:44 FILE EXECUTED
+2026-10-10 04:42:49 FILE EXECUTED
+2026-10-10 04:42:54 FILE EXECUTED
+2026-10-10 04:43:00 FILE EXECUTED
+2026-10-10 04:43:05 FILE EXECUTED
+2026-10-10 04:43:10 FILE EXECUTED
+2026-10-10 04:43:15 FILE EXECUTED
+2026-10-10 04:43:21 FILE EXECUTED
+2026-10-10 04:43:26 FILE EXECUTED
+2026-10-10 04:43:32 FILE EXECUTED
+2026-10-10 04:43:37 FILE EXECUTED
+2026-10-10 04:43:42 FILE EXECUTED
+2026-10-10 05:41:11 FILE EXECUTED
+2026-10-10 05:41:16 FILE EXECUTED
+2026-10-10 05:41:22 FILE EXECUTED
+2026-10-10 05:41:27 FILE EXECUTED
+2026-10-10 05:41:32 FILE EXECUTED
+2026-10-10 05:41:37 FILE EXECUTED
+2026-10-10 05:41:43 FILE EXECUTED
+2026-10-10 05:41:48 FILE EXECUTED
+2026-10-10 05:41:53 FILE EXECUTED
+2026-10-10 05:41:58 FILE EXECUTED
+2026-10-10 05:42:04 FILE EXECUTED
+2026-10-10 05:42:09 FILE EXECUTED
+2026-10-10 05:42:14 FILE EXECUTED
+2026-10-10 05:56:50 FILE EXECUTED
+2026-10-10 05:56:56 FILE EXECUTED
+2026-10-10 05:57:01 FILE EXECUTED
+2026-10-10 05:57:06 FILE EXECUTED
+2026-10-10 05:57:11 FILE EXECUTED
+2026-10-10 05:57:16 FILE EXECUTED
+2026-10-10 05:57:22 FILE EXECUTED
+2026-10-10 05:57:27 FILE EXECUTED
+2026-10-10 05:57:32 FILE EXECUTED
+2026-10-10 05:57:37 FILE EXECUTED
+2026-10-10 05:57:42 FILE EXECUTED
+2026-10-10 05:57:47 FILE EXECUTED
+2026-10-10 05:57:53 FILE EXECUTED
+2026-10-10 06:03:57 FILE EXECUTED
+2026-10-10 06:04:02 FILE EXECUTED
+2026-10-10 06:04:07 FILE EXECUTED
+2026-10-10 06:04:12 FILE EXECUTED
+2026-10-10 06:04:18 FILE EXECUTED
+2026-10-10 06:04:23 FILE EXECUTED
+2026-10-10 06:04:28 FILE EXECUTED
+2026-10-10 06:04:34 FILE EXECUTED
+2026-10-10 06:04:39 FILE EXECUTED
+2026-10-10 06:04:44 FILE EXECUTED
+2026-10-10 06:04:49 FILE EXECUTED
+2026-10-10 06:04:55 FILE EXECUTED

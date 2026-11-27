@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.bajajholographics.com/</loc></url>
+
+  <!-- Product category pages -->
+  <url><loc>https://www.bajajholographics.com/product/subcategory.php?slug=films</loc></url>
+  <url><loc>https://www.bajajholographics.com/product/subcategory.php?slug=foils</loc></url>
+  <url><loc>https://www.bajajholographics.com/product/subcategory.php?slug=wads</loc></url>
+  <url><loc>https://www.bajajholographics.com/product/subcategory.php?slug=labels</loc></url>
+  <url><loc>https://www.bajajholographics.com/product/subcategory.php?slug=machines</loc></url>
+  <url><loc>https://www.bajajholographics.com/product/subcategory.php?slug=tapes</loc></url>
+
+  <!-- Solutions pages -->
+  <url><loc>https://www.bajajholographics.com/solutions/anti-counterfeiting.php?slug=anti-counterfeiting</loc></url>
+  <url><loc>https://www.bajajholographics.com/solutions/anti-counterfeiting.php?slug=brand-protection</loc></url>
+  <url><loc>https://www.bajajholographics.com/solutions/anti-counterfeiting.php?slug=product-authentication</loc></url>
+  <url><loc>https://www.bajajholographics.com/solutions/anti-counterfeiting.php?slug=packaging-labelling</loc></url>
+  <url><loc>https://www.bajajholographics.com/solutions/anti-counterfeiting.php?slug=digital-solutions</loc></url>
+
+  <!-- Industry pages -->
+  <url><loc>https://www.bajajholographics.com/industry/index.php?slug=agrochemical</loc></url>
+  <url><loc>https://www.bajajholographics.com/industry/index.php?slug=fmcg</loc></url>
+  <url><loc>https://www.bajajholographics.com/industry/index.php?slug=home-appliances</loc></url>
+  <url><loc>https://www.bajajholographics.com/industry/index.php?slug=medicine-and-healthcare</loc></url>
+  <url><loc>https://www.bajajholographics.com/industry/index.php?slug=automotive</loc></url>
+
+  <!-- Knowledge centre and contact pages -->
+  <url><loc>https://www.bajajholographics.com/knowledge_centre/career.php</loc></url>
+  <url><loc>https://www.bajajholographics.com/knowledge_centre/our-infra.php</loc></url>
+  <url><loc>https://www.bajajholographics.com/knowledge_centre/news.php</loc></url>
+  <url><loc>https://www.bajajholographics.com/knowledge_centre/case-studies.php</loc></url>
+  <url><loc>https://www.bajajholographics.com/knowledge_centre/blog.php</loc></url>
+  <url><loc>https://www.bajajholographics.com/contact_us.php</loc></url>
+</urlset>
